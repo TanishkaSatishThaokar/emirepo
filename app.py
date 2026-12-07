@@ -7,14 +7,7 @@ def health():
     return "Active"
 @app.route("/repayment")
 def repayment():
-    return "Repay"
-@app.route("/emiplan")
-def emiplan():
-    return "EMI plan"
-@app.route("/profile")
-def profile():cd264e4
-    return "profile"
-
-
+    return "Repayment"
+xyz
 if __name__=="__main__":
     app.run(debug=True)
