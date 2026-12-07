@@ -8,7 +8,10 @@ def health():
 @app.route("/repayment")
 def repayment():
     return "Repayment"
-xyz
-XYZ
+@app.route("/emiplan")
+def emiplan():
+    return "EMI plan"
+
+
 if __name__=="__main__":
     app.run(debug=True)
